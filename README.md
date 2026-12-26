@@ -8,7 +8,7 @@ I'm a computer science student at the Hong Kong University of Science and Techno
 
 I built a mobile app so my parents can ask everyday questions in Chinese and check the original book. A Cloudflare Pages Function ranks entries with BM25, sends up to 12 matches to DeepSeek and streams the answer back to their phones.
 
-Changing 时间 (“time”) to 工期 (“project duration”) moved one relevant entry from outside the first 12 results to first place. [Compare the two questions](https://dongyuanzhai.github.io/#retrieval) or [reproduce the retrieval check](https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md).
+[See how wording affects retrieval](https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md#a-one-word-change) or [run the comparison](https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md#reproduce-the-check).
 
 ### [Sentence order and math reasoning](https://dongyuanzhai.github.io/#reasoning) · Python and vLLM
 
