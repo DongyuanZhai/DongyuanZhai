@@ -10,6 +10,12 @@ I built a mobile app so my parents can ask everyday questions in Chinese and che
 
 [See how wording affects retrieval](https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md#a-one-word-change) or [run the comparison](https://github.com/DongyuanZhai/family-guide/blob/main/docs/retrieval.md#reproduce-the-check).
 
+### [MorningLine](https://github.com/DongyuanZhai/MorningLine) · SwiftUI and Python
+
+I built a Mac app that brings AI news, research papers and open-source projects from seven sources into one morning brief. A Python script collects the latest items, and the SwiftUI app ranks them locally using bookmarks and reading history.
+
+[Preview a brief in Chinese](https://github.com/DongyuanZhai/MorningLine/blob/main/docs/images/home.png) or [run the offline demo](https://github.com/DongyuanZhai/MorningLine#try-the-offline-demo) without an API key.
+
 ### [Sentence order and math reasoning](https://dongyuanzhai.github.io/#reasoning) · Python and vLLM
 
 I used dynamic programming to bring related facts closer together in math word problems without changing the sentences. On 198 matched GSM-Infinite problems, reordering raised accuracy from **47.0% to 71.7%** for Qwen3.5-9B and **29.8% to 75.3%** for Granite 4.2-8B.
