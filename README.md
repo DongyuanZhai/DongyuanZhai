@@ -12,9 +12,9 @@ I built a mobile app so my parents can ask everyday questions in Chinese and che
 
 ### [MorningLine](https://github.com/DongyuanZhai/MorningLine) · SwiftUI and Python
 
-I built a Mac app that brings AI news, research papers and open-source projects from seven sources into one morning brief. A Python script collects the latest items, and the SwiftUI app ranks them locally using bookmarks and reading history.
+I built a native macOS app that aggregates AI news, research papers and open-source projects from seven sources. It combines a Python collection pipeline with SwiftUI, personalized ranking, bilingual reading and on-device translation with context-aware AI terminology correction.
 
-[Preview a brief in Chinese](https://github.com/DongyuanZhai/MorningLine/blob/main/docs/images/home.png) or [run the offline demo](https://github.com/DongyuanZhai/MorningLine#try-the-offline-demo) without an API key.
+Preview the [English](https://github.com/DongyuanZhai/MorningLine/blob/main/docs/images/english.png) and [Chinese](https://github.com/DongyuanZhai/MorningLine/blob/main/docs/images/home.png) editions or [run the offline demo](https://github.com/DongyuanZhai/MorningLine#try-the-offline-demo) without an API key.
 
 ### [Sentence order and math reasoning](https://dongyuanzhai.github.io/#reasoning) · Python and vLLM
 
